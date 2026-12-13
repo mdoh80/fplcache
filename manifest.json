@@ -1,7 +1,7 @@
 {
     "bootstrap": "bootstrap.json.xz",
-    "current_gameweek": 14,
+    "current_gameweek": 15,
     "fixtures": "fixtures.json.xz",
-    "generated_at": "2026-12-12T09:21:23Z",
+    "generated_at": "2026-12-13T04:16:25Z",
     "live": "live.json.xz"
 }
